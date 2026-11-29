@@ -77,3 +77,6 @@ Best screen 48 (str-linen-partner-laundry-subscription-prague) below gate 55; de
 
 ## 2026-11-25 (trade-regulated screen, no deep dive)
 Best screen 46 (adr-safety-adviser-retainer-small-hauliers-cz) below gate 55; deep dive done 2026-11-21 so weekly rule not due. Backlog A/B/C exhausted again: /harvest overdue. NEN not verified in cloud run.
+
+## 2026-11-29 (local-physical screen, no deep dive)
+Best screen 42 (district-micro-dump-clearance-subcontract-prague) below gate 55; deep dive done 2026-11-27 so weekly rule not due. Backlog A/B/C nearly exhausted (/harvest overdue, only ~19 new lines). NEN not verified in cloud run.
