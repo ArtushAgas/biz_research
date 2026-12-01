@@ -126,3 +126,6 @@ Best screen 58 (cz-industrial-exporters-german-leadgen-cz, deep-dived, Pass). Ba
 
 ## 2026-11-30 (trade-regulated screen)
 Best screen 46 (window-facade-cleaning-specialist-sub-public-cleaners-prague). Useful: autohled.cz (transfer price anchors), carvago.com/cs/prodat and cc.cz Ajedeš article (consignment fees), PPL/Česká pošta tariffs. Weak: A/B/C backlog exhausted, trade-regulated lines mostly used; a fresh /harvest is overdue.
+
+## 2026-12-01 (digital-saas screen)
+Best screen 38 (three-way tie: accessibility pack, portal-stavebnika precheck, estate digital accounts), no deep dive (last 2026-11-27). Useful: dauc.cz Taxomat article (killed investor-tax idea), gov.cz death-life-event page (free contract cancellation), DIA accessibility monitoring report, mmr.gov.cz Verifikátor metodika. Backlog A/B/C exhausted again; /harvest overdue.

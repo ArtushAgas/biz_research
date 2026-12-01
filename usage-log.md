@@ -80,3 +80,6 @@ Best screen 46 (adr-safety-adviser-retainer-small-hauliers-cz) below gate 55; de
 
 ## 2026-11-29 (local-physical screen, no deep dive)
 Best screen 42 (district-micro-dump-clearance-subcontract-prague) below gate 55; deep dive done 2026-11-27 so weekly rule not due. Backlog A/B/C nearly exhausted (/harvest overdue, only ~19 new lines). NEN not verified in cloud run.
+
+## 2026-12-01 (digital-saas screen, no deep dive)
+Best screen 38 (tie of three) below gate 55; deep dive done 2026-11-27 so weekly rule not due. All five screeners had no live Czech price anchors. /harvest overdue; NEN not verified in cloud run.
