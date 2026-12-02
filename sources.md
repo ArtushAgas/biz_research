@@ -129,3 +129,6 @@ Best screen 46 (window-facade-cleaning-specialist-sub-public-cleaners-prague). U
 
 ## 2026-12-01 (digital-saas screen)
 Best screen 38 (three-way tie: accessibility pack, portal-stavebnika precheck, estate digital accounts), no deep dive (last 2026-11-27). Useful: dauc.cz Taxomat article (killed investor-tax idea), gov.cz death-life-event page (free contract cancellation), DIA accessibility monitoring report, mmr.gov.cz Verifikátor metodika. Backlog A/B/C exhausted again; /harvest overdue.
+
+## 2026-12-02 (b2b-services screen)
+Best screen 58 (amazon-dach-launch-retainer-czech-brands), deep-dived 55 Pass. Useful: drweb.de Amazon agency comparison (DE price ranges, paid listings), clutch.co/cz Amazon agencies, helium10.com/pricing, ppc.land (Amazon agency-fee changes). Weak: A/B/C backlog exhausted again (/harvest overdue); NEN not searchable via site: queries; Czech agencies publish no prices.
