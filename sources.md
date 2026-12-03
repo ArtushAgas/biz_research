@@ -132,3 +132,6 @@ Best screen 38 (three-way tie: accessibility pack, portal-stavebnika precheck, e
 
 ## 2026-12-02 (b2b-services screen)
 Best screen 58 (amazon-dach-launch-retainer-czech-brands), deep-dived 55 Pass. Useful: drweb.de Amazon agency comparison (DE price ranges, paid listings), clutch.co/cz Amazon agencies, helium10.com/pricing, ppc.land (Amazon agency-fee changes). Weak: A/B/C backlog exhausted again (/harvest overdue); NEN not searchable via site: queries; Czech agencies publish no prices.
+
+## 2026-12-03 (ecommerce-import screen)
+Best screen 50 (stroller-baby-gear-spare-parts-eshop-cz), no deep dive. Scout notes backlog A/B/C exhausted, /harvest overdue. Useful: e15.cz unstaffed-gym article (CZ gym market map), businessinfo.cz (2027 care benefit), energozrouti.cz (care/babysitting prices), TED notices. Blocked 403 for fetch: businessinfo.cz, deutsche-startups.de, drmax.cz.
