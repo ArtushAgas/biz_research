@@ -135,3 +135,6 @@ Best screen 58 (amazon-dach-launch-retainer-czech-brands), deep-dived 55 Pass. U
 
 ## 2026-12-03 (ecommerce-import screen)
 Best screen 50 (stroller-baby-gear-spare-parts-eshop-cz), no deep dive. Scout notes backlog A/B/C exhausted, /harvest overdue. Useful: e15.cz unstaffed-gym article (CZ gym market map), businessinfo.cz (2027 care benefit), energozrouti.cz (care/babysitting prices), TED notices. Blocked 403 for fetch: businessinfo.cz, deutsche-startups.de, drmax.cz.
+
+## 2026-12-05 (trade-regulated screen)
+Best screen 53 (sewer-cctv-inspection-svj-housebuyers-obce-prague), no deep dive. Backlog A/B/C still exhausted, /harvest overdue. Useful: Czech sewer-camera price lists (prahakanalizace.cz, vservis.cz, tvs-centrum.cz, a-efekt.cz), tipcars.com, cebia.cz, TED notices. Blocked 403 from cloud: deutsche-startups.de, crowe.com, businessinfo.cz; NEN not readable.
