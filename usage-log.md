@@ -83,3 +83,6 @@ Best screen 42 (district-micro-dump-clearance-subcontract-prague) below gate 55;
 
 ## 2026-12-01 (digital-saas screen, no deep dive)
 Best screen 38 (tie of three) below gate 55; deep dive done 2026-11-27 so weekly rule not due. All five screeners had no live Czech price anchors. /harvest overdue; NEN not verified in cloud run.
+
+## 2026-12-07 (b2b-services screen, no deep dive)
+Best screen 52 (medical-practice-cleaning-hygiene-plan-prague) below gate 55; deep dive done 2026-12-02 so weekly rule not due. No Czech price anchors for any of the five; NEN not verified in cloud run (TED used). Backlog A/B/C exhausted: /harvest overdue.
