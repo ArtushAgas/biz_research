@@ -138,3 +138,6 @@ Best screen 50 (stroller-baby-gear-spare-parts-eshop-cz), no deep dive. Scout no
 
 ## 2026-12-05 (trade-regulated screen)
 Best screen 53 (sewer-cctv-inspection-svj-housebuyers-obce-prague), no deep dive. Backlog A/B/C still exhausted, /harvest overdue. Useful: Czech sewer-camera price lists (prahakanalizace.cz, vservis.cz, tvs-centrum.cz, a-efekt.cz), tipcars.com, cebia.cz, TED notices. Blocked 403 from cloud: deutsche-startups.de, crowe.com, businessinfo.cz; NEN not readable.
+
+## 2026-12-08 (ecommerce-import screen)
+Best screen 52 (eshop-micro-acquisition-buy-and-improve-cz), no deep dive. Backlog A/B/C still exhausted, /harvest overdue. Useful: eshopiste.cz (shop asks and revenue), arws.cz and fakturoid.cz (valuation multiples), mzd.gov.cz and epravo.cz (decree 308/2025), head.com/cs_CZ and alza.cz (padel prices). NEN not readable via search.
