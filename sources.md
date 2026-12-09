@@ -141,3 +141,6 @@ Best screen 53 (sewer-cctv-inspection-svj-housebuyers-obce-prague), no deep dive
 
 ## 2026-12-08 (ecommerce-import screen)
 Best screen 52 (eshop-micro-acquisition-buy-and-improve-cz), no deep dive. Backlog A/B/C still exhausted, /harvest overdue. Useful: eshopiste.cz (shop asks and revenue), arws.cz and fakturoid.cz (valuation multiples), mzd.gov.cz and epravo.cz (decree 308/2025), head.com/cs_CZ and alza.cz (padel prices). NEN not readable via search.
+
+## 2026-12-09 (local-physical screen + weekly deep dive)
+Best screen 46 (rest-area-mobile-wc-service-rsd-dns-cz, tie with senior-meal-delivery), deep dive 39.5 Pass. New useful source: TED API (api.ted.europa.eu/v3/notices/search) works from cloud as NEN substitute for award notices, bidder counts and values; hlidacstatu.cz, smlouvy.gov.cz. NEN pages not readable in cloud. Backlog A/B/C exhausted, /harvest overdue.
