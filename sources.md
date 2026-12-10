@@ -144,3 +144,6 @@ Best screen 52 (eshop-micro-acquisition-buy-and-improve-cz), no deep dive. Backl
 
 ## 2026-12-09 (local-physical screen + weekly deep dive)
 Best screen 46 (rest-area-mobile-wc-service-rsd-dns-cz, tie with senior-meal-delivery), deep dive 39.5 Pass. New useful source: TED API (api.ted.europa.eu/v3/notices/search) works from cloud as NEN substitute for award notices, bidder counts and values; hlidacstatu.cz, smlouvy.gov.cz. NEN pages not readable in cloud. Backlog A/B/C exhausted, /harvest overdue.
+
+## 2026-12-10 (trade-regulated screen, no deep dive)
+Best screen 50 (lab-sample-courier-routes-clinics-prague) below gate 55; deep dive done 2026-12-09 so weekly rule not due. TED API (api.ted.europa.eu/v3/notices/search) again the usable NEN substitute, but scout-quoted notice numbers/values could not all be re-verified (ČMI, ZUUL): treat scout TED figures as unverified until opened. Backlog A/B/C still exhausted: /harvest overdue. ceskenoviny.cz (school scheme subsidy rates), energozrouti.cz (UCO prices) useful but undated.
