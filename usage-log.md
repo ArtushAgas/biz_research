@@ -86,3 +86,6 @@ Best screen 38 (tie of three) below gate 55; deep dive done 2026-11-27 so weekly
 
 ## 2026-12-07 (b2b-services screen, no deep dive)
 Best screen 52 (medical-practice-cleaning-hygiene-plan-prague) below gate 55; deep dive done 2026-12-02 so weekly rule not due. No Czech price anchors for any of the five; NEN not verified in cloud run (TED used). Backlog A/B/C exhausted: /harvest overdue.
+
+## 2026-12-11 (digital-saas screen, no deep dive)
+Best screen 38 (tie: foreign-staff-permit-compliance-tracker-cz, marketplace-seller-dac7-records-and-tax-pack-cz) below gate 55; deep dive done 2026-12-09 so weekly rule not due. Backlog A/B/C exhausted, /harvest overdue. TED API worked; NEN not verified in cloud run; no live Czech paid-competitor prices for tender trackers or permit trackers. Zakazky GOV (free, AI summaries, bid submission since 15 Jun 2026) is a new substitute for B2G tooling ideas.
