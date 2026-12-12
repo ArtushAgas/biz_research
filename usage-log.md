@@ -89,3 +89,6 @@ Best screen 52 (medical-practice-cleaning-hygiene-plan-prague) below gate 55; de
 
 ## 2026-12-11 (digital-saas screen, no deep dive)
 Best screen 38 (tie: foreign-staff-permit-compliance-tracker-cz, marketplace-seller-dac7-records-and-tax-pack-cz) below gate 55; deep dive done 2026-12-09 so weekly rule not due. Backlog A/B/C exhausted, /harvest overdue. TED API worked; NEN not verified in cloud run; no live Czech paid-competitor prices for tender trackers or permit trackers. Zakazky GOV (free, AI summaries, bid submission since 15 Jun 2026) is a new substitute for B2G tooling ideas.
+
+## 2026-12-12 (b2b-services screen + deep dive)
+Best screen 57 (building-floorplan-passport-dns-public-landlords-cz) cleared gate 55; deep dive final 53.5 Pass (reshaped private/SVJ variant 59). TED API worked (verified JMK DNS awards); NEN not verified in cloud run. Backlog A/B/C exhausted: /harvest overdue.
