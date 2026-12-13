@@ -92,3 +92,6 @@ Best screen 38 (tie: foreign-staff-permit-compliance-tracker-cz, marketplace-sel
 
 ## 2026-12-12 (b2b-services screen + deep dive)
 Best screen 57 (building-floorplan-passport-dns-public-landlords-cz) cleared gate 55; deep dive final 53.5 Pass (reshaped private/SVJ variant 59). TED API worked (verified JMK DNS awards); NEN not verified in cloud run. Backlog A/B/C exhausted: /harvest overdue.
+
+## 2026-12-13 (ecommerce-import screen, no deep dive)
+Best screen 46 (cleaning-robot-dealer-raas-cleaning-firms-prague) below gate 55; deep dive within last 7 days (2026-12-12), so Stage 2 skipped. Others: affiliate 41, used e-bike DACH 40, de-icing salt 35, e-scooter parts 33. A/B/C backlog exhausted; /harvest overdue (16 new lines left). NEN not verified (site: search returns nothing); TED API worked. Idea Radar republished.
