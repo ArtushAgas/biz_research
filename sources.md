@@ -150,3 +150,6 @@ Best screen 50 (lab-sample-courier-routes-clinics-prague) below gate 55; deep di
 
 ## 2026-12-11 (digital-saas screen, no deep dive)
 Best screen 38. Useful: financnisprava.gov.cz (DAC7 stats and bazaar FAQ), mpsv.gov.cz and mv.gov.cz (foreigner records), idoklad.cz and money.cz (vendor VAT-clawback features), businessinfo.cz (Zakazky GOV). TED API usable as NEN substitute. Fetch 403: crowe.com, deutsche-startups.de.
+
+## 2026-12-15 (trade-regulated screen, no deep dive)
+Best screen 48 (cbam-importer-declarant-desk) below gate 55; deep dive within last 7 days (2026-12-12), so Stage 2 skipped. Useful: ey.com/cs_cz and bdo.cz (CBAM rules), tzb-info.cz and epravo.cz (heating inspection price ~20-25k CZK), mzd.gov.cz and mzp.gov.cz (asbestos rules), cnb.cz (insurance intermediary registration). Backlog thin: 15 new lines, none unscreened in A/B/C groups; a /harvest is due.
