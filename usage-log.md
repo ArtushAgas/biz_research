@@ -97,3 +97,5 @@ Best screen 57 (building-floorplan-passport-dns-public-landlords-cz) cleared gat
 Best screen 46 (cleaning-robot-dealer-raas-cleaning-firms-prague) below gate 55; deep dive within last 7 days (2026-12-12), so Stage 2 skipped. Others: affiliate 41, used e-bike DACH 40, de-icing salt 35, e-scooter parts 33. A/B/C backlog exhausted; /harvest overdue (16 new lines left). NEN not verified (site: search returns nothing); TED API worked. Idea Radar republished.
 
 2026-12-15 | trade-regulated screen: CBAM desk 48, haulier insurance broker 46, drone roof survey 41, asbestos coordinator 34, SVJ heating inspection 31. Best 48 below gate 55, deep dive 2026-12-12 within 7 days so Stage 2 skipped. Backlog thin (15 new, A/B/C exhausted): /harvest overdue. NEN not verified; TED/web worked. Idea Radar republished (v19).
+
+2026-12-16 | digital-saas screen: cleaning KPI app 50, eval analytics subcontract 47, PV flex setup 36, pet CRM 27, repair bonus desk 22. Best 50 below gate 55, deep dive 2026-12-12 within 7 days so Stage 2 skipped. Backlog exhausted: /harvest due.

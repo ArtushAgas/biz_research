@@ -153,3 +153,6 @@ Best screen 38. Useful: financnisprava.gov.cz (DAC7 stats and bazaar FAQ), mpsv.
 
 ## 2026-12-15 (trade-regulated screen, no deep dive)
 Best screen 48 (cbam-importer-declarant-desk) below gate 55; deep dive within last 7 days (2026-12-12), so Stage 2 skipped. Useful: ey.com/cs_cz and bdo.cz (CBAM rules), tzb-info.cz and epravo.cz (heating inspection price ~20-25k CZK), mzd.gov.cz and mzp.gov.cz (asbestos rules), cnb.cz (insurance intermediary registration). Backlog thin: 15 new lines, none unscreened in A/B/C groups; a /harvest is due.
+
+## 2026-12-16 (digital-saas screen, no deep dive)
+Best screen 50 (cleaning-kpi-evidence-logbook-app-cz) below gate 55; deep dive 2026-12-12 within 7 days so Stage 2 skipped. Useful: TED API api.ted.europa.eu/v3/notices/search (works from cloud, gave award values), reenio.com/en/pricing, capterra.com (foreign cleaning-app prices), cez.cz flexibility pages, bmluk.gv.at (AT repair bonus). Backlog A/B/C essentially exhausted; /harvest is due.
