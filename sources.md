@@ -156,3 +156,6 @@ Best screen 48 (cbam-importer-declarant-desk) below gate 55; deep dive within la
 
 ## 2026-12-16 (digital-saas screen, no deep dive)
 Best screen 50 (cleaning-kpi-evidence-logbook-app-cz) below gate 55; deep dive 2026-12-12 within 7 days so Stage 2 skipped. Useful: TED API api.ted.europa.eu/v3/notices/search (works from cloud, gave award values), reenio.com/en/pricing, capterra.com (foreign cleaning-app prices), cez.cz flexibility pages, bmluk.gv.at (AT repair bonus). Backlog A/B/C essentially exhausted; /harvest is due.
+
+## 2026-12-17 (b2b-services screen, no deep dive)
+Best screen 52 (ai-literacy-workshops-smes-public-bodies-cz) below gate 55; deep dive 2026-12-12 within 7 days so Stage 2 skipped. Useful: digismoothie.com (published e-mail flow prices), gopas.cz course PDFs, tuvsud.com, TED API api.ted.europa.eu/v3/notices/search (worked for scout; screeners without shell could not use it). Weak: BIMobject (no prices), austrian BMF (ZKO3 free). Backlog A/B/C essentially exhausted: a /harvest is due.
