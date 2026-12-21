@@ -99,3 +99,5 @@ Best screen 46 (cleaning-robot-dealer-raas-cleaning-firms-prague) below gate 55;
 2026-12-15 | trade-regulated screen: CBAM desk 48, haulier insurance broker 46, drone roof survey 41, asbestos coordinator 34, SVJ heating inspection 31. Best 48 below gate 55, deep dive 2026-12-12 within 7 days so Stage 2 skipped. Backlog thin (15 new, A/B/C exhausted): /harvest overdue. NEN not verified; TED/web worked. Idea Radar republished (v19).
 
 2026-12-16 | digital-saas screen: cleaning KPI app 50, eval analytics subcontract 47, PV flex setup 36, pet CRM 27, repair bonus desk 22. Best 50 below gate 55, deep dive 2026-12-12 within 7 days so Stage 2 skipped. Backlog exhausted: /harvest due.
+
+2026-12-21 | digital-saas screen: tip-pool payroll tool 46, RSD rest-area DNS upkeep 44, public media DNS agency 34, material-list RFQ basket 31, master-franchise scout 30. Best 46 below gate 55, deep dive 2026-12-19 within 7 days so Stage 2 skipped. A/B/C backlog exhausted (3 of 5 candidates built from TED/news): /harvest overdue. NEN and browser not available in cloud.
