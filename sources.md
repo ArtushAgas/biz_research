@@ -159,3 +159,5 @@ Best screen 50 (cleaning-kpi-evidence-logbook-app-cz) below gate 55; deep dive 2
 
 ## 2026-12-17 (b2b-services screen, no deep dive)
 Best screen 52 (ai-literacy-workshops-smes-public-bodies-cz) below gate 55; deep dive 2026-12-12 within 7 days so Stage 2 skipped. Useful: digismoothie.com (published e-mail flow prices), gopas.cz course PDFs, tuvsud.com, TED API api.ted.europa.eu/v3/notices/search (worked for scout; screeners without shell could not use it). Weak: BIMobject (no prices), austrian BMF (ZKO3 free). Backlog A/B/C essentially exhausted: a /harvest is due.
+## 2026-12-22 (b2b-services screen, no deep dive)
+Best 50 (hotel-pricing-as-a-service-prague-independents) below gate 55; deep dive 2026-12-19 within 7 days. Useful: pwc.com/cz success-fee sourcing terms (403 on fetch, snippet only), pricelabs.co/plans (USD 19.99/listing), smlouvy.gov.cz (occupational exam 440-620 CZK), nk-expand.cz (competitor, no public price). TED API via curl works; NEN not readable in cloud.

@@ -101,3 +101,5 @@ Best screen 46 (cleaning-robot-dealer-raas-cleaning-firms-prague) below gate 55;
 2026-12-16 | digital-saas screen: cleaning KPI app 50, eval analytics subcontract 47, PV flex setup 36, pet CRM 27, repair bonus desk 22. Best 50 below gate 55, deep dive 2026-12-12 within 7 days so Stage 2 skipped. Backlog exhausted: /harvest due.
 
 2026-12-21 | digital-saas screen: tip-pool payroll tool 46, RSD rest-area DNS upkeep 44, public media DNS agency 34, material-list RFQ basket 31, master-franchise scout 30. Best 46 below gate 55, deep dive 2026-12-19 within 7 days so Stage 2 skipped. A/B/C backlog exhausted (3 of 5 candidates built from TED/news): /harvest overdue. NEN and browser not available in cloud.
+
+2026-12-22 | b2b-services screen: hotel pricing service 50, procurement success-fee sourcing 44, DE support desk e-shops 40, preventive-health programmes 33, pallet booking desk 33. Best 50 below gate 55, deep dive 2026-12-19 within 7 days so Stage 2 skipped. A/B/C backlog exhausted (candidates built on fresh research); /harvest due.
