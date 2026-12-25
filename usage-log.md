@@ -105,3 +105,5 @@ Best screen 46 (cleaning-robot-dealer-raas-cleaning-firms-prague) below gate 55;
 2026-12-22 | b2b-services screen: hotel pricing service 50, procurement success-fee sourcing 44, DE support desk e-shops 40, preventive-health programmes 33, pallet booking desk 33. Best 50 below gate 55, deep dive 2026-12-19 within 7 days so Stage 2 skipped. A/B/C backlog exhausted (candidates built on fresh research); /harvest due.
 
 2026-12-24 | local-physical screen: beer-line sanitation route 49, SVJ window servicing 48, sandpit sand exchange 38, ride-hail driver bundle 33, coffee grounds collection 31. Best 49 below gate 55, deep dive 2026-12-19 within 7 days so Stage 2 skipped. Backlog nearly exhausted (all 5 candidates freshly researched, no backlog ids): /harvest overdue. NEN and browser not available in cloud.
+
+2026-12-25 | trade-regulated screen: PENB lead engine 50, DNS revision desk 44, care-aids rental 41, age-check audits 38, SVJ meter catch-up 24. Best 50 below gate 55, deep dive 2026-12-19 within 7 days so Stage 2 skipped. NEN/browser unavailable; TED notices unreadable. Backlog A/B/C exhausted: /harvest overdue.
