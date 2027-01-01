@@ -163,3 +163,6 @@ Best screen 52 (ai-literacy-workshops-smes-public-bodies-cz) below gate 55; deep
 Best 50 (hotel-pricing-as-a-service-prague-independents) below gate 55; deep dive 2026-12-19 within 7 days. Useful: pwc.com/cz success-fee sourcing terms (403 on fetch, snippet only), pricelabs.co/plans (USD 19.99/listing), smlouvy.gov.cz (occupational exam 440-620 CZK), nk-expand.cz (competitor, no public price). TED API via curl works; NEN not readable in cloud.
 
 2026-12-27: TED API search works from the cloud host (filter organisation-country-buyer=CZE; title-phrase queries unreliable). Screen scores today: 36-46 (no source line above 46).
+
+## 2027-01-01 (b2b-services screen, no deep dive)
+Best screen 46 (building-notice-lead-feed-for-trades-cz) below gate 55; deep dive 2026-12-31 within 7 days. Backlog A/B/C exhausted, /harvest overdue. Useful: TED API (winner-selection-status clos-nw finds failed tenders; BT-27-Lot lot estimates), safesitefacilities.co.uk and bmi.gv.at (tower rental anchors), fakturoid.cz/idoklad.cz/money.cz (invoicing prices), forvismazars.com (VAT bad-debt 2027 rules).
